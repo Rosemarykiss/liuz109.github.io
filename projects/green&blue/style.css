@@ -65,31 +65,6 @@ h1 { font-weight: 900;
   top: -80%;
 }
 
-body {
-  position: relative;
-  isolation: isolate;
-}
-
-body::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-
-  background-image: url("images/girl.png");
-  background-repeat: no-repeat;
-  background-size: min(72vw, 1000px) auto;
-  background-position: right -8vw top -170px;
-  opacity: 0.80;
-}
-
-@media (max-width: 680px) {
-  body::before {
-    display: none;
-  }
-}
-
 .tracks { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 20px; }
 .track img { display: block; width: 100%; height: auto; }
 .track h2 { font-weight: 400; font-size: 1.2rem; line-height: 1.2; margin: 14px 0 4px; }
