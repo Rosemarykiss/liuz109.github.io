@@ -4,7 +4,7 @@ body {
   margin: 0;
   padding: 24px 64px 56px;
   min-height: 100vh;
-  background: linear-gradient(135deg, #b3d9c1, #94c4e7);
+  background: linear-gradient(135deg, #a8d6b9, #85bbe1);
   color: #214743;
   font-family: "range-sans-variable", sans-serif;
   font-weight: 400;
@@ -63,6 +63,31 @@ h1 { font-weight: 900;
   height: auto;
   left: -27%;
   top: -80%;
+}
+
+body {
+  position: relative;
+  isolation: isolate;
+}
+
+body::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+
+  background-image: url("images/girl.png");
+  background-repeat: no-repeat;
+  background-size: min(72vw, 1000px) auto;
+  background-position: right -8vw top -170px;
+  opacity: 0.80;
+}
+
+@media (max-width: 680px) {
+  body::before {
+    display: none;
+  }
 }
 
 .tracks { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 20px; }
