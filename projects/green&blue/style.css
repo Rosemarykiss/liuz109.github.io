@@ -57,7 +57,13 @@ h1 { font-weight: 900;
   position: relative;
 }
 
-.pin img { position: absolute; width: 141%; left: -30%; top: -71%; }
+.pin img {
+  position: absolute;
+  width: 152%;
+  height: auto;
+  left: -27%;
+  top: -80%;
+}
 
 .tracks { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 20px; }
 .track img { display: block; width: 100%; height: auto; }
