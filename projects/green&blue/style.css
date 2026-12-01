@@ -4,12 +4,20 @@ body {
   margin: 0;
   padding: 24px 64px 56px;
   min-height: 100vh;
-  background: linear-gradient(135deg, #d5efdc, #bddcf8);
+  background: linear-gradient(135deg, #b3d9c1, #94c4e7);
   color: #214743;
-  font-family: "slight-chance-mono", sans-serif;
+  font-family: "range-sans-variable", sans-serif;
   font-weight: 400;
   font-style: normal;
   line-height: 1.55;
+}
+.cover-button {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
 }
 
 nav, main { max-width: 1480px; margin-inline: auto; }
@@ -67,4 +75,22 @@ h1 { font-weight: 900;
 
 @media (max-width: 460px) {
   .tracks { grid-template-columns: 1fr; gap: 26px; }
+}
+
+@media (hover: hover) {
+  .track img {
+    transition: transform 0.25s ease;
+  }
+
+  .track img:hover {
+    transform: scale(1.06);
+  }
+}
+
+.track .lyrics {
+  white-space: pre-line;
+}
+
+.track-story + .track-story {
+  margin-top: 8px;
 }
