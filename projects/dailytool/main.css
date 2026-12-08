@@ -218,12 +218,14 @@ header p {
 .information {
     display: grid;
     grid-template-columns: 1.5fr 1fr;
-    gap: 60px 80px;
+    gap: 45px 80px;
 }
 
 .information h3 {
-    font-size: 28px;
-    margin-bottom: 18px;
+    font-size: 32px;
+    font-weight: 600;
+    font-style: italic;
+    margin-bottom: 22px;
 }
 
 .information p {
@@ -359,3 +361,59 @@ header p {
     }
 }
 
+/* Typography */
+
+header h1 {
+    font-weight: 800;
+}
+
+.brewing > p:first-child {
+    font-weight: 400;
+    font-style: italic;
+}
+
+.search input {
+    font-weight: 400;
+}
+
+#timer {
+    font-weight: 300;
+}
+
+#status {
+    font-weight: 400;
+    font-style: italic;
+}
+
+#temperature {
+    font-weight: 400;
+}
+
+.controls button {
+    font-weight: 500;
+}
+
+.smallTitle {
+    font-weight: 500;
+    font-style: italic;
+}
+
+#teaName {
+    font-weight: 700;
+    letter-spacing: -0.025em;
+}
+
+.information h3 {
+    font-weight: 500;
+    font-style: italic;
+}
+
+.information p {
+    font-weight: 400;
+    font-style: normal;
+}
+
+.information .swatch p {
+    font-size: 14px;
+    font-weight: 400;
+}
