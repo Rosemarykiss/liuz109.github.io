@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>steep.</title>
+
+    <link rel="stylesheet" href="https://use.typekit.net/tbd8rzg.css">
+    <link rel="stylesheet" href="main.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>steep.</h1>
+    </header>
+
+    <main>
+
+        <section class="brewing">
+
+            <div class="search">
+                <input
+                    type="text"
+                    id="teaInput"
+                    list="teaList"
+                    placeholder="Enter your tea..."
+                    autocomplete="off"
+                >
+
+                <datalist id="teaList">
+                    <option value="Jasmine Tea">
+                    <option value="Black Tea">
+                    <option value="Green Tea">
+                    <option value="Oolong Tea">
+                    <option value="White Tea">
+                    <option value="Pu-erh Tea">
+                    <option value="Chamomile Tea">
+                    <option value="Hibiscus Tea">
+                </datalist>
+
+                <button onclick="findTea()">▶</button>
+            </div>
+
+            <p id="message"></p>
+
+            <div class="clock">
+
+                <svg viewBox="0 0 240 240">
+                    <circle class="ticks"
+                        cx="120" cy="120" r="116"/>
+
+                    <circle class="track"
+                        cx="120" cy="120" r="105"/>
+
+                    <circle id="progress"
+                        cx="120" cy="120" r="105"/>
+                </svg>
+
+                <div class="clockText">
+                    <div id="timer">00:00</div>
+                    <p id="status">Ready to steep?</p>
+                </div>
+
+            </div>
+
+            <p id="temperature"></p>
+
+            <div class="controls">
+                <button onclick="startTimer()">Start</button>
+                <button onclick="pauseTimer()">Pause</button>
+                <button onclick="resetTimer()">Reset</button>
+            </div>
+
+        </section>
+
+        <section id="teaInfo" hidden>
+
+            <p class="smallTitle"></p>
+
+            <h2 id="teaName"></h2>
+
+            <div class="information">
+
+                <div class="story">
+                    <h3>The Story</h3>
+                    <p id="history"></p>
+                </div>
+
+                <div class="profile">
+                    <h3>The Profile</h3>
+                    <p id="origin"></p>
+                    <p id="flavor"></p>
+                    <p id="caffeine"></p>
+                </div>
+
+                <div class="benefits">
+                    <h3>The Goodness</h3>
+                    <p id="benefits"></p>
+                </div>
+
+                <div class="palette">
+                    <h3>The Palette</h3>
+                    <div id="paletteSwatches" class="swatches"></div>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
